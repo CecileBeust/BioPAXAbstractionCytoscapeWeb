@@ -1,0 +1,27 @@
+Late endosomal microautophagy,abstraction:IsAChildOf,Autophagy,
+Chaperone Mediated Autophagy,abstraction:IsAChildOf,Autophagy,
+Macroautophagy,abstraction:IsAChildOf,Autophagy,
+Receptor Mediated Mitophagy,abstraction:IsAChildOf,Mitophagy,
+PINK1-PRKN Mediated Mitophagy,abstraction:IsAChildOf,Mitophagy,
+Mitophagy,abstraction:IsAChildOf,Selective autophagy,
+Pexophagy,abstraction:IsAChildOf,Selective autophagy,
+Aggrephagy,abstraction:IsAChildOf,Selective autophagy,
+Lipophagy,abstraction:IsAChildOf,Selective autophagy,
+Selective autophagy,abstraction:IsAChildOf,Macroautophagy,
+Chaperone Mediated Autophagy,abstraction:NextStepPathway,Macroautophagy,NextStepParentPathway
+Aggrephagy,abstraction:NextStepPathway,Autophagy,NextStepParentPathway
+Lipophagy,abstraction:NextStepPathway,Autophagy,NextStepParentPathway
+Chaperone Mediated Autophagy,abstraction:NextStepPathway,Autophagy,NextStepParentPathway
+Late endosomal microautophagy,abstraction:NextStepPathway,Autophagy,NextStepParentPathway
+Receptor Mediated Mitophagy,abstraction:NextStepPathway,Autophagy,NextStepParentPathway
+PINK1-PRKN Mediated Mitophagy,abstraction:NextStepPathway,Autophagy,NextStepParentPathway
+Chaperone Mediated Autophagy,abstraction:NextStepPathway,Selective autophagy,NextStepParentPathway
+Chaperone Mediated Autophagy,abstraction:NextStepPathway,Lipophagy,NextStepPathway
+Aggrephagy,abstraction:NextStepPathway,Late endosomal microautophagy,NextStepPathway
+Lipophagy,abstraction:NextStepPathway,Late endosomal microautophagy,NextStepPathway
+Chaperone Mediated Autophagy,abstraction:NextStepPathway,Late endosomal microautophagy,NextStepPathway
+Late endosomal microautophagy,abstraction:NextStepPathway,Chaperone Mediated Autophagy,NextStepPathway
+Aggrephagy,abstraction:NextStepPathway,Chaperone Mediated Autophagy,NextStepPathway
+Lipophagy,abstraction:NextStepPathway,Chaperone Mediated Autophagy,NextStepPathway
+Receptor Mediated Mitophagy,abstraction:NextStepPathway,Macroautophagy,NextStepPathway
+PINK1-PRKN Mediated Mitophagy,abstraction:NextStepPathway,Macroautophagy,NextStepPathway
